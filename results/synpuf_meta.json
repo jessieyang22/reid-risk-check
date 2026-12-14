@@ -1,0 +1,10 @@
+{
+  "beneficiaries_with_claims": 86717,
+  "claim_dx_mentions": 2611067,
+  "distinct_codes": 11897,
+  "distinct_code3": 1008,
+  "codes_used_by_lt11_patients_pct": 34.31117088341599,
+  "median_codes_per_patient": 21.0,
+  "median_code3_per_patient": 19.0,
+  "mentions_kept_after_lt11_suppression_pct": 99.3815172111631
+}

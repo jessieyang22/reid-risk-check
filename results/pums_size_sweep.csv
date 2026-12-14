@@ -1,0 +1,13 @@
+rows,set,pct_unique
+5000,3 + region (PUMA),96.37333333333333
+5000,"6 + Medicare, Medicaid, 6 disability flags",99.52
+5000,"6, age bands + 4 edu groups + no region",30.733333333333334
+20000,3 + region (PUMA),86.80499999999999
+20000,"6 + Medicare, Medicaid, 6 disability flags",98.31333333333333
+20000,"6, age bands + 4 edu groups + no region",19.095
+100000,3 + region (PUMA),55.70433333333333
+100000,"6 + Medicare, Medicaid, 6 disability flags",92.60466666666667
+100000,"6, age bands + 4 edu groups + no region",10.367333333333335
+392318,3 + region (PUMA),23.085609123211274
+392318,"6 + Medicare, Medicaid, 6 disability flags",79.71365066094342
+392318,"6, age bands + 4 edu groups + no region",5.610244750432047

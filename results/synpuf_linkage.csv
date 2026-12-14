@@ -1,0 +1,36 @@
+variant,k_known,eligible,sampled,pct_unique,pct_le5,median_matches
+"full codes, demo incl. county",0,86717,4000,49.325,86.625,2.0
+"full codes, demo incl. county",1,86717,4000,91.325,99.52499999999999,1.0
+"full codes, demo incl. county",2,83397,4000,98.725,99.925,1.0
+"full codes, demo incl. county",3,80371,4000,99.75,100.0,1.0
+"full codes, demo incl. county",5,75061,4000,100.0,100.0,1.0
+"full codes, demo with state only",0,86717,4000,3.85,18.075,23.0
+"full codes, demo with state only",1,86717,4000,58.62500000000001,84.775,1.0
+"full codes, demo with state only",2,83397,4000,89.2,98.1,1.0
+"full codes, demo with state only",3,80371,4000,97.175,99.8,1.0
+"full codes, demo with state only",5,75061,4000,99.825,100.0,1.0
+"full codes, no demographics",0,86717,4000,0.0,0.0,86717.0
+"full codes, no demographics",1,86717,4000,0.075,0.375,1648.5
+"full codes, no demographics",2,83397,4000,7.825,20.625,56.0
+"full codes, no demographics",3,80371,4000,35.625,55.60000000000001,4.0
+"full codes, no demographics",5,75061,4000,83.125,94.1,1.0
+"full codes + year, demo state",0,86717,4000,3.85,18.075,23.0
+"full codes + year, demo state",1,86717,4000,70.5,91.85,1.0
+"full codes + year, demo state",2,83397,4000,95.1,99.5,1.0
+"full codes + year, demo state",3,80374,4000,99.45,100.0,1.0
+"full codes + year, demo state",5,75088,4000,100.0,100.0,1.0
+"3-digit category, demo state",0,86717,4000,3.85,18.075,23.0
+"3-digit category, demo state",1,86717,4000,31.55,66.8,3.0
+"3-digit category, demo state",2,83292,4000,61.550000000000004,90.55,1.0
+"3-digit category, demo state",3,80177,4000,82.075,97.95,1.0
+"3-digit category, demo state",5,74665,4000,96.8,99.95,1.0
+"3-digit category, no demographics",0,86717,4000,0.0,0.0,86717.0
+"3-digit category, no demographics",1,86717,4000,0.0,0.025,9844.0
+"3-digit category, no demographics",2,83292,4000,0.15,0.65,1463.5
+"3-digit category, no demographics",3,80177,4000,1.975,6.2,257.5
+"3-digit category, no demographics",5,74665,4000,17.349999999999998,35.949999999999996,14.0
+"rare codes (<11 pts) dropped, demo state",0,86654,4000,4.3,18.8,23.0
+"rare codes (<11 pts) dropped, demo state",1,86654,4000,59.375,86.1,1.0
+"rare codes (<11 pts) dropped, demo state",2,83319,4000,88.225,98.35000000000001,1.0
+"rare codes (<11 pts) dropped, demo state",3,80294,4000,97.6,99.775,1.0
+"rare codes (<11 pts) dropped, demo state",5,74963,4000,99.9,100.0,1.0
